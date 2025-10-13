@@ -25,17 +25,17 @@ class _HomeViewState extends State<HomeView> {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
-        backgroundColor: Colors.black87,
+        backgroundColor: Colors.teal.shade700,
         title: const Text('Record List'),
       ),
       body: ListView.builder(
-        padding: const EdgeInsets.symmetric(vertical: 12.0),
+        padding: const EdgeInsets.symmetric(vertical: 8.0),
         itemCount: _fundings.length,
         itemBuilder: (context, index) {
           return Padding(
             padding: const EdgeInsets.symmetric(
-              horizontal: 12.0,
-              vertical: 8.0,
+              horizontal: 15.0,
+              vertical: 5.0,
             ),
             child: FundingCard(funding: _fundings[index]),
           );

@@ -16,7 +16,7 @@ class _FundingCardState extends State<FundingCard> {
   @override
   Widget build(BuildContext context) {
     return SizedBox(
-      height: 355,
+      height: 350,
       child: Stack(
         children: [
           // Background image from internet
